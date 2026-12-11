@@ -1,6 +1,6 @@
 [![Published on Vaadin Directory](https://img.shields.io/badge/Vaadin%20Directory-published-00b4f0.svg)](https://vaadin.com/directory/component/vertical-menu-addon)
 [![Stars on vaadin.com/directory](https://img.shields.io/vaadin-directory/star/vertical-menu-addon.svg)](https://vaadin.com/directory/component/vertical-menu-addon)
-[![Build Status](https://jenkins.flowingcode.com/job/VerticalMenu-addon/badge/icon)](https://jenkins.flowingcode.com/job/VerticalMenu-addon)
+[![Build Status](https://github.com/FlowingCode/VerticalMenuAddon/actions/workflows/maven.yml/badge.svg)](https://github.com/FlowingCode/VerticalMenuAddon/actions/workflows/maven.yml)
 [![Vaadin Directory](https://img.shields.io/vaadin-directory/v/vertical-menu-addon)](https://vaadin.com/directory/component/vertical-menu-addon)
 [![Javadoc](https://img.shields.io/badge/javadoc-00b4f0)](https://javadoc.flowingcode.com/artifact/com.flowingcode.addons/vertical-menu)
 
@@ -48,7 +48,7 @@ Add the following dependencies in your pom.xml file:
 </repository>
 ```
 
-For SNAPSHOT versions see [here](https://maven.flowingcode.com/snapshots/).
+SNAPSHOT versions are published to [GitHub Packages](https://github.com/FlowingCode/VerticalMenuAddon/packages) (`https://maven.pkg.github.com/FlowingCode/VerticalMenuAddon`), which requires authenticating with a GitHub token that has the `read:packages` scope.
 
 ## Building and running demo
 
